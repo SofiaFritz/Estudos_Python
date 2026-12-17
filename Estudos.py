@@ -113,34 +113,34 @@ campanhas = [
     {'nome': 'Verão', 'roi': 1.5},
 ]
 
-rentavis = []
+rentaveis = [] # Corrigido 'rentavis' para manter o mesmo nome usado no loop
 
-for c in campanhas:
+for c in campanhas_roi:
     if c['roi'] >= 1.0:
         rentaveis.append(c['nome'])
-    
-print(rentaveis)
+
+print(rentaveis) # ['Black Friday', 'Verão']
 
 - Funções
 
-# def: criar função
+# def : cria uma função
 
-def calcular_taxa_entrega(envios, entregas): # Try, except. Tratamento de erro valor 0
+def calcular_taxa_entrega(envios, entregas):
+    # try / except evita que o código quebre se 'envios' for 0 (ZeroDivisionError)
     try:
         taxa_entrega = entregas / envios
-    except:
-        taxa_entrega = 0 
+    except ZeroDivisionError:
+        taxa_entrega = 0
     return taxa_entrega
-    
- calcular_taxa_entrega(18_500, 9_600) # Chamar a função e substituindo as variáveis por valores
- 
- def calcular_roi(custo, cliques, valor_por_clique=5): # O 5 ficou definido com valor padrão.
-     receita = cliques * valor_por_clique
-     roi = (receita - custo) / custo * 100
-     return roi
-     
- calcular_roi(500, 200) # Não precisa repetir o valor padrão
- 
- calcular_roi(500, 200, 10) # Mas se colocar o valor, o código vai respeitar o valor que eu coloquei
+
+calcular_taxa_entrega(18_500, 9_600) # Sem espaço extra antes de 'calcular_taxa_entrega'
+
+def calcular_roi(custo, cliques, valor_por_clique=5): # valor_por_clique tem valor padrão 5
+    receita = cliques * valor_por_clique
+    roi = ((receita - custo) / custo) * 100
+    return roi
+
+calcular_roi(500, 200)     # Usa valor_por_clique = 5
+calcular_roi(500, 200, 10) # Sobrescreve e usa valor_por_clique = 10
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
