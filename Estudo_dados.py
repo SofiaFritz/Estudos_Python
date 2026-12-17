@@ -57,3 +57,5 @@ df.dropo(columns = 'coluna') # Dropa coluna (tira)
 df.sort_values(by = 'coluna', ascending = False) # ascending=False define a ordenação decrescente, do maior para o menor (Z → A).
 
 df['coluna_numeros'] = df['coluna_numero_2'] / df['coluna_numero_3'] # Atualiza a coluna 'coluna_numeros' com o resultado da divisão dos valores de 'coluna_numero_2' pelos de 'coluna_numero_3'. Sem uso do for
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
