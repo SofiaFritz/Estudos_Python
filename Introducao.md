@@ -1,6 +1,3 @@
-Aqui está o conteúdo organizado em Markdown pronto para colar no GitHub (`README.md` ou outro arquivo `.md`). Corrigi alguns pequenos erros de digitação, syntax highlights (`python`, `bash`), tabelas e adicionei formatação limpa:
-
-```markdown
 # Introdução ao Python
 
 Anotações e conceitos iniciais de Python, lógica de programação e estruturas de dados.
