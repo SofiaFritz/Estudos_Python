@@ -203,12 +203,3 @@ nome = "Sofia"
 print(hash(nome))
 
 ```
-
-```
-
-### O que foi ajustado:
-* Corrigidos pequenos erros de digitação (ex: `Progama` → `Programa`, `Identação` → `Indentação`, `copreensão` → `compreensão`, `espeçamento` → `espaçamento`, `'idade: 18` → `'idade': 18` e `S` → `'S'` na lista mista).
-* Removida a seção duplicada de `Lista` que estava logo antes de `Heap`.
-* Adicionados blocos de código com destaque de sintaxe (`bash`, `python`, `text`) e tabelas para facilitar a leitura no GitHub.
-
-```
