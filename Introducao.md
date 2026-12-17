@@ -1,6 +1,6 @@
 ---
 
-## Introdução Python
+# Introdução Python
 
 ---
 
@@ -20,11 +20,11 @@ df = pd.read_csv(nome do arquivo)
 
 ---
 
--> Progama:
+- Progama:
 
 Entrada -> Processamento -> Saída
 
--> Fluxograma:
+- Fluxograma:
 
 Círculo: Início a fim
 Retângulo: Ação/Processamento
@@ -32,7 +32,7 @@ Paralelograma: Entrada
 Retângulo chanfrado: Saída
 Losangulo: Teste condicinal
 
--> Pseudocódigo
+- Pseudocódigo
 
 Ex.1 - Programa Soma:
 
@@ -49,7 +49,7 @@ Enquanto A for maior que 1
 	A <- A - 1 
 Retorne Fatorial
 
--> Clareza e manutenção:
+- Clareza e manutenção:
 
 Identação: Récuo de linhas que define a lógica do código.
 
@@ -62,7 +62,7 @@ Identação: Récuo de linhas que define a lógica do código.
 5. Cada função deve focar em uma única responsabilidade.
 6. Verbos no infinitivo para descrever ação de função.
 
--> Tipos de dados em Python:
+- Tipos de dados em Python:
 
 Int: Inteiros
 Float: Decimais (números flutuantes)
