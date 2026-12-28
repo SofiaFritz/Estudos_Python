@@ -27,3 +27,29 @@ Repositório dedicado aos meus estudos de **Python** aplicados à análise e man
 
 ```bash
 pip install pandas requests plotly jupyter
+
+```
+
+### Arquvido de importação em Python
+```
+Dunder init ou __init__
+
+```
+
+### Como fazer um commit do VsCode para o GitHub? 
+```
+git commit -m "feat: Descrição" 
+
+```
+
+### Adicionar arquivos no GitHub.
+```
+git add.
+
+```
+
+### Rodar arquivo específico
+```
+python3 src/model/entities/music.py
+
+```
