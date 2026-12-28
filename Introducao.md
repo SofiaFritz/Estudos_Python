@@ -4,6 +4,28 @@ Anotações e conceitos iniciais de Python, lógica de programação e estrutura
 
 ---
 
+### Aquitetura MVC
+
+Utilizada para organizar e estruturar código em sistemas que envolvem interface do usuário e lógica de negócios.
+
+1. Models:
+
+Armazena e gerencia os dados do aplicativo.
+
+2. Views:
+
+Apresenta os dados ao usuário e por lidar com a interface do usuário.
+
+3. Controllers:
+
+Recebe dados do usuário do View, processa e utliza no Model conforme necessário. Ele armazena a regra de negócio.
+
+### Fluxo
+
+Usuário <-> View <=> Controller <=> Model
+
+```
+
 ## Instalação e Configuração
 
 ### Via CMD (winget)
