@@ -225,3 +225,12 @@ nome = "Sofia"
 print(hash(nome))
 
 ```
+
+### Instanciar outra classe
+
+```
+obj = UsersRepositoryInterface() # Errado
+
+class OutraClass(UsersRepositoryInterface) # Certo
+
+```
