@@ -22,8 +22,8 @@ venv
 # src/main/process_handler.py
 
 from src.view.first_view import introduction_page
-from .constructor.song_register_constructor import song_register_process
-from .constructor.playlist_creator_constructor import playlist_creator_process
+from src.constructor.song_register_constructor import song_register_process
+from src.constructor.playlist_creator_constructor import playlist_creator_process
 
 def start() -> None:
     while True:
@@ -122,7 +122,7 @@ class SongRegisterView:
 # src/main/contructor/song_register_constructor.py
 
 from src.view.song_register_view from SongRegisterView
-from .controllers.song_register_controller import SongRegisterController
+from src.controllers.song_register_controller import SongRegisterController
 
 def song_register_process():
     song_register_view = SongRegisterView()
@@ -139,7 +139,7 @@ def song_register_process():
 # src/main/controllers/song_register_controllers.py
 
 from src.models.entities.music import Music
-from .models.repositories.music_repository import musics_repository
+from src.models.repositories.music_repository import musics_repository
 
 class SongRegisterController:
     def insert(self, new_song_informations: dict) -> dict:
@@ -297,7 +297,7 @@ class playlistCreatorView:
 # src/main/constructor/playlist_creator_constructor.py
 
 from src.view.playlist_creator_view import PlaylistCreatorView
-from .controllers.playlist_creator_controller import PlaylistCreatorController
+from src.controllers.playlist_creator_controller import PlaylistCreatorController
 
 def playlist_creator_process():
   playlist_creator_view = PlaylistCreatorView()
